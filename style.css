@@ -1,0 +1,86 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    
+}
+#dropdown:hover #dropdown-menu {
+    display: block;
+}
+#dropdown-menu {
+    height: 200px;
+    
+}
+
+
+
+.navbar button {
+    border-radius: 40px;
+    height: 50px;
+    background-color: #0087db;
+    color: white;
+    border: none;
+}
+.navbar .nav-link {
+    font-size: 14px;
+     color: #707070;
+    font-size: 12px;
+    font-weight: 500;
+}
+.carousel-caption {
+   text-align: left;
+   padding-left: 40px;
+   
+}
+.carousel-item img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 300px;
+    }
+}
+
+@media (max-width: 576px) {
+    .carousel-item img {
+        height: 200px;
+    }
+}
+
+
+
+.carousel-caption button {
+border-radius: 30PX;
+height: 50PX;
+width: 150PX;
+color: white;
+background-color: #0087db;
+border: none;
+}
+.carousel-item img {
+  filter: brightness(60%); 
+}
+.d-flex img {
+    max-width: 140px;
+    height: 50px;
+    filter: grayscale(60%);
+    
+    
+}
+#hero button {
+    height: 40px; width: 150px; border-radius: 20px;
+    background-color: #0087db;
+    color: white;
+    border: none;
+}
+.text-center #hero:hover button {
+    color: white;
+}
+
+input::placeholder {
+  color: #ffffff; /* Change to your desired color */
+  opacity: 1; /* Make sure it's fully visible */
+}
